@@ -66,5 +66,3 @@ A powerful SMS, Call & WhatsApp bombing tool for educational and testing purpose
 ## 👨‍💻 Author
 
 **Shivam Raj** ([@BetterCallShiv](https://github.com/BetterCallShiv))
-- Email: [bettercallshiv@gmail.com](mailto:bettercallshiv@gmail.com)
-- GitHub: [github.com/BetterCallShiv](https://github.com/BetterCallShiv)
